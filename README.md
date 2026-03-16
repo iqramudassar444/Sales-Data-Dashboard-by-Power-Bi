@@ -140,11 +140,6 @@ Based on the analysis:
 ------------------------------------------------------------------------
 
 ## 📷 Dashboard Preview
-
-(Add screenshots of your Power BI dashboard here)
-
-Example:
-
 ![Dashboard Screenshot](dashboard.png)
 
 ------------------------------------------------------------------------
